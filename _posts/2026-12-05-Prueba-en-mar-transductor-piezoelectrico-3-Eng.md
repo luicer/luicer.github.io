@@ -24,7 +24,7 @@ header:
 
 [Español]({% post_url 2026-12-05-Prueba-en-mar-transductor-piezoelectrico-3 %})
 
-## Goal of the actualization
+## Goal of the update
 
 The previous post presented the first sea-trial results obtained with the echosounder and a 200 kHz transducer. Reviewing those tests identified two clear areas for improvement:
 
