@@ -13,7 +13,8 @@ tags:
   - Ultrasonidos
   - Prueba en Mar
   - Kayak
-  - Sonar DIY
+  - DIY
+  - Sonar 
   
 
 

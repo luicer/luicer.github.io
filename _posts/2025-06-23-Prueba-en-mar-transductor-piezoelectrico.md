@@ -8,12 +8,13 @@ categories:
 
 full-width: true
 tags:
-  - Piezoeléctrico
-  - Transductor
-  - Ultrasonidos
-  - Prueba en Mar
+  - Piezoelectric
+  - Transducer
+  - Ultrasound
+  - Sea Test
   - Kayak
-  - Sonar DIY
+  - DIY
+  - Sonar 
 
 
 excerpt: En esta entrada se muestra la prueba en mar real de un sistema ecosonar de bajo coste, incluyendo el diseño de la carcasa estanca, la app de visualización y los resultados obtenidos en condiciones reales.
